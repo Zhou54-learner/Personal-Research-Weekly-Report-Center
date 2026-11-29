@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-label="两条独立学习主线与各自的学习 SOP">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#677b86"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#008875"/></marker></defs>
+<rect width="1200" height="730" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="36" y="39" font-size="25" text-anchor="start" fill="#23343e" font-weight="600">两条独立学习主线与各自的学习 SOP</text>
+<path d="M36 57 H1164" stroke="#d6dfe4" stroke-width="1.5"/>
+<rect x="36" y="76" width="550" height="517" rx="10" fill="#fbfcfd" stroke="#c4d0d6" stroke-width="1.4"/>
+<text x="52" y="103" font-size="18" text-anchor="start" fill="#3c5488" font-weight="600">拓扑物理｜理论理解与独立推导</text>
+<rect x="614" y="76" width="550" height="517" rx="10" fill="#fbfcfd" stroke="#c4d0d6" stroke-width="1.4"/>
+<text x="630" y="103" font-size="18" text-anchor="start" fill="#3c5488" font-weight="600">AI4S｜理论学习与小型实验</text>
+<rect x="55" y="113" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="311.0" y="146.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">明确物理问题</text>
+<text x="311.0" y="170.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">对象、相互作用、可观察现象</text>
+<path d="M311 187 L311 208" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="55" y="208" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="311.0" y="241.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">基本原理与模型假设</text>
+<text x="311.0" y="265.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">变量、条件与近似</text>
+<path d="M311 282 L311 303" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="55" y="303" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="311.0" y="336.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">数学推导</text>
+<text x="311.0" y="360.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">关键步骤亲手完成</text>
+<path d="M311 377 L311 398" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="55" y="398" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="311.0" y="431.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">解释物理过程</text>
+<text x="311.0" y="455.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">为什么发生、改变条件会怎样</text>
+<path d="M311 472 L311 493" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="55" y="493" width="512" height="74" rx="8" fill="#eaf5f1" stroke="#008875" stroke-width="1.5"/>
+<text x="311.0" y="526.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">无提示复推与变式检验</text>
+<text x="311.0" y="550.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">按需数值验证</text>
+<rect x="633" y="113" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="889.0" y="146.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">理解数学与算法</text>
+<text x="889.0" y="170.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">前向传播、梯度、损失函数等</text>
+<path d="M889 187 L889 208" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="633" y="208" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="889.0" y="241.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">确定实验问题与假设</text>
+<text x="889.0" y="265.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">控制变量与评价方法</text>
+<path d="M889 282 L889 303" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="633" y="303" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="889.0" y="336.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">自主编程或人机协同</text>
+<text x="889.0" y="360.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">按当前学习目的分工</text>
+<path d="M889 377 L889 398" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="633" y="398" width="512" height="74" rx="8" fill="#f1f5fa" stroke="#3c5488" stroke-width="1.5"/>
+<text x="889.0" y="431.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">运行实验并检查数据</text>
+<text x="889.0" y="455.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">保存参数、结果及失败记录</text>
+<path d="M889 472 L889 493" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="633" y="493" width="512" height="74" rx="8" fill="#eaf5f1" stroke="#008875" stroke-width="1.5"/>
+<text x="889.0" y="526.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">分析结果与修正理解</text>
+<text x="889.0" y="550.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">回到原理、提出下一项实验</text>
+<rect x="55" y="613" width="1090" height="72" rx="8" fill="#f5f7f8" stroke="#a9b7be" stroke-width="1.5"/>
+<text x="600.0" y="645.0" font-size="20" text-anchor="middle" fill="#23343e" font-weight="600">共同积累的工作方法</text>
+<text x="600.0" y="669.0" font-size="16" text-anchor="middle" fill="#526571" font-weight="400">原始记录与知识笔记分开、按证据判断掌握程度、灵活归档、阶段复盘</text>
+<path d="M311 593 L311 613" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<path d="M889 593 L889 613" fill="none" stroke="#677b86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="36" y="710" font-size="15" text-anchor="start" fill="#526571" font-weight="400">两条主线独立推进；共同方法不构成学科内容上的前后依赖。</text>
+</g>
+</svg>
